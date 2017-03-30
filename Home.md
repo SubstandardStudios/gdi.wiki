@@ -1,2 +1,2 @@
 Welcome to the Substandard Studios wiki!
-Our company is solely based on producing entertainment. Ranging from games to other crap we'll make someday.
+This wiki is devoted to our game to be, which is currently operating under the name 'Cogitatio'. It started out as a table-top game Jacob came up with in a moment of boredom, and evolved into something even greater. We are aiming to create a game that isn't just a series of pointless clicking, 
